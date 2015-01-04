@@ -1,4 +1,5 @@
-If I did this right, I just created a wiki that will be attached to Zeke's script.  The script doesn't include code to read in a dataset, but it assumes that a dataset will be stored in td.  One example script to read things in would be:
+If I did this right, I just created a wiki that will be attached to Zeke's script.  The script doesn't include code to read in a dataset, but it assumes that a dataset will be stored in td.  One example script to read things in would be:  
+`
      train.column.types <- c('integer',   # PassengerId
                          'factor',    # Survived 
                          'factor',    # Pclass
@@ -14,4 +15,4 @@ If I did this right, I just created a wiki that will be attached to Zeke's scrip
      )
      trainData <- read.csv("train.csv", header=TRUE, colClasses=train.column.types, na.strings=c("NA", "") )
      trainData -> td
-
+`
